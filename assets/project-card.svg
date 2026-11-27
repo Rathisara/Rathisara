@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 140" role="img" aria-labelledby="title description">
+  <title id="title">Sakura project card banner</title>
+  <desc id="description">A soft lavender gradient with a plum blossom branch and drifting cherry blossom petals.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6F0FC"/>
+      <stop offset="1" stop-color="#CBB8E8"/>
+    </linearGradient>
+    <radialGradient id="petal" cx="50%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#FFF3F8"/>
+      <stop offset="1" stop-color="#F1A3C3"/>
+    </radialGradient>
+    <path id="blossom-petal" d="M0,-11 C7,-11 11,-4 8,4 C6.5,8 3,10 0,6.5 C-3,10 -6.5,8 -8,4 C-11,-4 -7,-11 0,-11Z"/>
+    <g id="blossom">
+      <use href="#blossom-petal" fill="url(#petal)" transform="rotate(0) translate(0,-8)"/>
+      <use href="#blossom-petal" fill="url(#petal)" transform="rotate(72) translate(0,-8)"/>
+      <use href="#blossom-petal" fill="url(#petal)" transform="rotate(144) translate(0,-8)"/>
+      <use href="#blossom-petal" fill="url(#petal)" transform="rotate(216) translate(0,-8)"/>
+      <use href="#blossom-petal" fill="url(#petal)" transform="rotate(288) translate(0,-8)"/>
+      <circle r="2.5" fill="#E8A0BF"/>
+    </g>
+  </defs>
+  <style>
+    .fall { animation: fall 8s linear infinite; }
+    .sway { animation: sway 3.5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    @keyframes fall { from { transform: translateY(-18px); } to { transform: translateY(165px); } }
+    @keyframes sway { from { transform: translateX(-8px) rotate(-30deg); } to { transform: translateX(8px) rotate(35deg); } }
+    @media (prefers-reduced-motion: reduce) { .fall, .sway { animation: none; } }
+  </style>
+  <rect width="1000" height="140" fill="url(#background)"/>
+  <g fill="none" stroke="#5B4170" stroke-linecap="round">
+    <path d="M1010,18 C940,28 900,70 820,58 S710,32 650,52" stroke-width="5"/>
+    <path d="M894,48 C882,76 860,92 830,105" stroke-width="3.5"/>
+    <path d="M780,53 C768,32 752,20 730,12" stroke-width="3"/>
+  </g>
+  <g transform="translate(949 34) scale(.9)"><use href="#blossom"/></g>
+  <g transform="translate(884 58) scale(.72)"><use href="#blossom"/></g>
+  <g transform="translate(817 61) scale(.92)"><use href="#blossom"/></g>
+  <g transform="translate(851 98) scale(.65)"><use href="#blossom"/></g>
+  <g class="fall" opacity=".8"><g class="sway" transform="translate(390 10) scale(.65)"><use href="#blossom-petal" fill="url(#petal)"/></g></g>
+  <g class="fall" opacity=".7" style="animation-delay:-3s"><g class="sway" transform="translate(560 42) scale(.5)"><use href="#blossom-petal" fill="url(#petal)"/></g></g>
+  <g class="fall" opacity=".75" style="animation-delay:-5s"><g class="sway" transform="translate(690 4) scale(.58)"><use href="#blossom-petal" fill="url(#petal)"/></g></g>
+</svg>
