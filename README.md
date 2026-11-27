@@ -1,109 +1,112 @@
-
 <!-- RATHISRI SARGURUNATHAN | GITHUB PROFILE -->
+
+<img width="100%" src="assets/header.svg" alt="Rathisri Sargurunathan, with cherry blossom petals falling"/>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=B9A7D8" alt="Lavender accent"/>
+*"Konnichiwa, watashi wa Rathisri desu" — Hello, I am Rathisri*
 
-# 🌸 Rathisri Sargurunathan
-
-**Information Technology Student · Full-Stack Developer**
-
-Building thoughtful web, mobile, and AI-powered applications.
-
-<a href="https://github.com/Rathisara">
-<img src="https://img.shields.io/badge/GitHub-493653?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/rathisri-sargurunathan-2018sara">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rathisri-sargurunathan-2018sara)
+[![Email](https://img.shields.io/badge/Email-493653?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+![Open to internships](https://img.shields.io/badge/Open%20to-Internships-CBB8E8?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🌷 About Me
+### 🌷 Who am I（自己紹介）
 
 🎓 B.Tech Information Technology · RMK Engineering College (2024–2028)
+💻 Full-stack web and mobile development
+🌱 Exploring AI, IoT, and smart technology
+🇯🇵 Studying Japanese (NAT-TEST Q5)
+🥅 **2026 vision:** 「日本語 × Full-Stack × AI」
 
-💻 Interested in full-stack web and mobile development.
-
-🌱 Exploring AI, IoT, and smart technology solutions.
-
-🇯🇵 Japanese learner · NAT-TEST Q5
+*「一歩ずつ」— Ippo zutsu — One step at a time.*
 
 ---
 
-## ✦ Featured Projects
+### 🎮 Play（ミニゲーム）
+
+<div align="center">
+<img width="100%" src="assets/petal-game.svg" alt="Animated game: a basket catches falling cherry blossom petals"/>
+</div>
+
+---
+
+### 🌸 Word of the day（今日の言葉）
+
+<!--WOTD_START-->
+<div align="center">
+
+## 学校
+
+**がっこう** · *gakkou* — school
+
+> 学校に行きます。
+> *Gakkou ni ikimasu.* — I go to school.
+
+<sub>27 Nov 2026 · word 6 of 34</sub>
+
+</div>
+<!--WOTD_END-->
+
+---
+
+### 🌱 Projects（プロジェクト）
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌱 AGROSENSE
-
-**Smart Farming · IoT · AI**
-
+### AGROSENSE
+**Smart farming · IoT · AI**
 Soil analysis, crop recommendations, sensor monitoring, and smart vertical farming.
-
 <sub>Flutter · Dart · Python · Supabase · ThingSpeak</sub>
+
+[Code](https://github.com/Rathisara/REPO-NAME) · [Demo](#)
 
 </td>
 <td width="50%" valign="top">
 
-### 🗣️ Silent Voice
-
+### Silent Voice
 **AI · Accessibility**
-
-An AI-enabled concept for converting speech into sign-language representations with animated avatars.
-
+Speech converted into sign-language representations with animated avatars.
 <sub>Speech Recognition · NLP · AI</sub>
+
+[Code](https://github.com/Rathisara/REPO-NAME)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧩 ContentPro
-
-**Full-Stack Web Application**
-
-A responsive web application with enquiry workflows, backend APIs, and database integration.
-
+### ContentPro
+**Full-stack web application**
+Responsive web app with enquiry workflows, backend APIs, and database integration.
 <sub>React · FastAPI · Supabase · Vercel · Render</sub>
+
+[Code](https://github.com/Rathisara/REPO-NAME) · [Live](#)
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 Data Analytics
-
-**EPAM Systems · Internship**
-
-Experience with data preparation, exploratory analysis, and data visualization.
-
-<sub>Data Preparation · EDA · Visualization</sub>
+### Up next
+[One line about what you are building now]
+<sub>[Tech]</sub>
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-<a href="https://github.com/Rathisara?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Projects-CBB8E8?style=for-the-badge&logo=github&logoColor=493653" alt="Explore projects"/>
-</a>
-
-</div>
-
 ---
 
-## 💼 Experience
+### 💼 Experience（経験）
 
 <details>
 <summary><b>Full-Stack Web Development · ContentPro</b> — June–August 2026</summary>
 
-- Developed responsive web application features.
-- Worked with React.js, FastAPI, and Supabase.
+- Built responsive web application features with React.js, FastAPI, and Supabase.
 - Contributed to API integration, testing, and deployment.
 
 </details>
@@ -111,43 +114,33 @@ Experience with data preparation, exploratory analysis, and data visualization.
 <details>
 <summary><b>Data Analytics · EPAM Systems</b> — June–July 2025</summary>
 
-- Worked on data preparation and exploratory analysis.
-- Explored data visualization and analytical workflows.
+- Worked on data preparation, exploratory analysis, and visualization.
 
 </details>
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech stack（技術）
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,python,dart,js&theme=light" height="40" alt="Java, Python, Dart and JavaScript"/>
-
-**Frontend & Mobile**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,flutter&theme=light" height="40" alt="HTML, CSS, React and Flutter"/>
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,supabase&theme=light" height="40" alt="Node.js, Express, FastAPI, PostgreSQL and Supabase"/>
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" height="40" alt="Git, GitHub, VS Code and Figma"/>
+<img src="https://skillicons.dev/icons?i=java,python,dart,js,html,css,react,flutter,nodejs,express,fastapi,postgres,supabase,git,github,vscode,figma&theme=light&perline=9" alt="Tech stack"/>
 
 </div>
 
 ---
 
+### 🏆 Achievements（実績）
+
+<!-- Add only real ones, for example: -->
+<!-- 🏆 **Hackathon name** — result -->
+🇯🇵 **NAT-TEST Q5** — Japanese language
+
+---
+
 <div align="center">
 
-**A little progress every day. 一歩ずつ 🌸**
-
-[GitHub](https://github.com/Rathisara) · [LinkedIn](https://www.linkedin.com/in/rathisri-sargurunathan-2018sara)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=CBB8E8" alt="Lavender footer accent"/>
+*「一歩ずつ、毎日少しずつ」*
+*Step by step, a little every day.* 🌸
 
 </div>
